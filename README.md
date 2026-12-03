@@ -27,4 +27,4 @@
 
 ## License
 
-See [LICENSE](LICENSE).
+本仓库以 [MIT 许可证](LICENSE)发布。授权仅涵盖发布者有权许可的内容，不包含第三方角色、商标或其他第三方素材的权利。
