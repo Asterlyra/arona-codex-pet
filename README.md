@@ -1,8 +1,8 @@
-# 小蓝 · Xiaolan
+# 阿洛娜 · Arona
 
-一个蓝白水手服、白色大蝴蝶结的自定义 Codex 宠物。
+一个蓝白水手服、白色大蝴蝶结的自定义 Codex 宠物，原名「小蓝」。
 
-![小蓝的待机画面](preview.png)
+![阿洛娜的待机画面](preview.png)
 
 ## 安装到 Codex
 
@@ -12,7 +12,9 @@
 - Windows：`%USERPROFILE%\.codex\pets\xiaolan\`
 - 自定义了 `CODEX_HOME`：`$CODEX_HOME/pets/xiaolan/`
 
-在支持本地自定义宠物的 ChatGPT / Codex 桌面版中，打开 **设置 → Pets（宠物）**，刷新列表或重启应用后选择 **小蓝 · Xiaolan**。这份包针对本地宠物目录；不要把 v2 图集裁成网页上传界面要求的其他尺寸。参见 [ChatGPT 宠物指南](https://learn.chatgpt.com/docs/pets)。
+在支持本地自定义宠物的 ChatGPT / Codex 桌面版中，打开 **设置 → Pets（宠物）**，刷新列表或重启应用后选择 **阿洛娜**。这份包针对本地宠物目录；不要把 v2 图集裁成网页上传界面要求的其他尺寸。参见 [ChatGPT 宠物指南](https://learn.chatgpt.com/docs/pets)。
+
+已有安装可直接更新原 `xiaolan` 目录中的配置。内部 ID 保持不变，不需要另装一份。
 
 ## 文件
 
